@@ -23,10 +23,6 @@ POST /api/users/login/
 
 ### Add Paragraph
 POST /api/paragraphs/add/
-
-### Search Word
-GET /api/paragraphs/search/?word=python
-
 ---
 
 ## Features
